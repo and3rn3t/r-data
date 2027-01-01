@@ -1,5 +1,11 @@
 # R Data Analysis Workspace
 
+> **Archived on 2027-01-01, and no longer maintained.**
+>
+> - **The figures are not verified.** The files in `data/raw` about cities in Iowa do not say exactly where each number comes from. Treat them as example data, not as facts.
+> - **The tests do not run.** The automatic checks are switched off, so nothing shows that the tests listed below still pass.
+> - **Some links lead nowhere.** The `docs/` folder named below does not exist.
+
 A complete, ready-to-use workspace for data analysis with R. This repository provides an organized structure, example scripts, and templates to streamline your data analysis workflow.
 
 ## 📋 Table of Contents
